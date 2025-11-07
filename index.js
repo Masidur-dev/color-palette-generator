@@ -1,4 +1,4 @@
-const generateBtn = document.getElementById("generateBtn");
+const generateBtn = document.getElementById("generateButton");
 
 const singleHexColorGenerator = () => {
   const hex = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, "A", "B", "C", "D", "E", "F"];
@@ -64,3 +64,6 @@ const renderColorPalette = () => {
 };
 renderColorPalette();
 generateBtn.addEventListener("click", renderColorPalette);
+
+
+
